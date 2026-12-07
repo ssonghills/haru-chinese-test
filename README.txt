@@ -1,0 +1,1 @@
+Beta 2: develop-beta2 브랜치에 파일을 업로드하세요. main 병합 전 별도 테스트 필요. 기존 saved/done 유지. 자유 번역 미지원.
